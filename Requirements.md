@@ -7,6 +7,6 @@
 5. This web application has no limits on free forms, including the number of survey items and the number of responses.
 6. This web application provides the ability to submit a choice on poll items and view or modify one’s choice any time during the polling period.
 7. This web application allowed everyone to see the results of the polls.
-8. Web visitors are not allowed to view the poll before the opening date.
+8. Web visitors are not allowed to view the polls before the opening date.
 9. This web application does not allow web visitors to vote or modify an existing vote after the closing date.
 10. The poll question and results in this web application can still be viewed after the closing date.
