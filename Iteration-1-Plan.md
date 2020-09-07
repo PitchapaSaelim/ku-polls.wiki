@@ -8,3 +8,6 @@
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface (no custom interface yet).
 
+## Retrospective and TA Suggestions
+to be added.
+
