@@ -7,7 +7,7 @@
 4. Web visitors can view the result of each choice on a poll question.
 5. Poll questions and their choices will be saved in a database.
 6. Poll questions can be created using the admin interface.
-7. Admin is allowed to view the history of modifications of the polls.
+7. Admin is allowed to view the history of modifications of the polls and recent actions.
 ## Evaluation Criteria
 1.
 2.
