@@ -14,5 +14,6 @@
 4. The web application shows all published poll questions.
 5. The web application has a “Back to List of Polls” link.
 6. In the voting results page, the votes align in a column.
+7. All code is committed to GitHub.
 ## Retrospective and TA Suggestions
 to be added.
