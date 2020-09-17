@@ -6,6 +6,7 @@
 3. The index page in the web application has “vote” and “results” links for each question and shows all published poll questions.
 4. The web application only shows the “vote” link for a poll where voting is allowed.
 5. The detail page and the voting results page in the web application has a “Back to List of Polls” link so web visitors can go back without voting.
+6. In the voting results page, the votes align in a column, omit the word “votes” after the count.
 ## Evaluation Criteria
 1. 
 2. 
