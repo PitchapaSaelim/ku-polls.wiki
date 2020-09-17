@@ -8,9 +8,11 @@
 5. The detail page and the voting results page in the web application has a “Back to List of Polls” link so web visitors can go back without voting.
 6. In the voting results page, the votes align in a column, omit the word “votes” after the count.
 ## Evaluation Criteria
-1. 
-2. 
-3. 
-4.
+1. Has an ending date for voting on a poll.
+2. Redirect web visitors where voting is not allowed.
+3. The web application has “vote” and “results” links for each question.
+4. The web application shows all published poll questions.
+5. The web application has a “Back to List of Polls” link.
+6. In the voting results page, the votes align in a column.
 ## Retrospective and TA Suggestions
 to be added.
