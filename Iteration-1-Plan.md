@@ -12,7 +12,7 @@
 1. The application can runs, display a list of polls question, votes, and show result for each choice on each question
 2. The application passes all units and interactive tests.
 3. The web application has CSS styling and texts are easy to read.
-4. The application have at least 2 interesting questions.
+4. The application has at least 2 interesting questions.
 5. All code is committed to GitHub.
 ## Retrospective and TA Suggestions
 to be added.
