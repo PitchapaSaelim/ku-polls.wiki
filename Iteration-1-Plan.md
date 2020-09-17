@@ -9,7 +9,7 @@
 6. Poll questions can be created using the admin interface.
 7. Admin is allowed to view the history of modifications of the polls and recent actions.
 ## Evaluation Criteria
-1. The application can runs, display a list of polls question, votes, and show result for each choice on each question
+1. The application can runs, display a list of polls question, votes, and show result for each choice on each question.
 2. The application passes all units and interactive tests.
 3. The web application has CSS styling and texts are easy to read.
 4. The application has at least 2 interesting questions.
