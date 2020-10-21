@@ -7,6 +7,7 @@
 4. Web visitors' new vote will replace the old vote.
 5. Web visitors are allowed to resubmit the available polls (where voting is allowed).
 6. A web application that the list of choices show previous selection when web visitors have selected a poll that they already voted.
+7. A web application has Logging. 
 ## Evaluation Criteria
 1. The application can run, displays the list of polls or poll results.
 2. An authenticated web visitor can submit a vote on the application.
@@ -14,6 +15,7 @@
 4. When the poll is in the active period, the user can resubmit.
 5. The list of choices on a web application shows a previous selection when web visitors have selected a poll that they already voted.
 6. The application passes all units and interactive tests.
-7. All code is committed to GitHub.
+7. The application can keep "logs" of events and activity.
+8. All code is committed to GitHub.
 ## Retrospective and TA Suggestions
 to be added.
